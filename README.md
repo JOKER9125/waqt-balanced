@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="showcase.png" alt="وقت متوازن" width="100%">
+<img src="icon.png" alt="وقت متوازن" width="100%">
 
 ### لأن طفولة أبنائنا تستحق توازناً أفضل
 
